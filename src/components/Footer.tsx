@@ -1,0 +1,57 @@
+import Link from "next/link";
+
+export default function Footer() {
+  return (
+    <footer className="border-t border-[#414752] bg-[#131313]">
+      <div className="mx-auto flex max-w-[1280px] flex-col items-center justify-between gap-4 px-6 py-8 md:flex-row">
+        <div className="flex items-center gap-4 text-sm text-[#8b919d]">
+          <span className="font-display">
+            <span className="text-[#58a6ff]">$</span> dev
+          </span>
+          <span>//</span>
+          <span>2026</span>
+        </div>
+
+        <div className="flex items-center gap-6 text-sm">
+          <Link
+            href="https://github.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[#8b919d] hover:text-[#58a6ff] transition-colors"
+          >
+            GitHub
+          </Link>
+          <Link
+            href="https://linkedin.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[#8b919d] hover:text-[#58a6ff] transition-colors"
+          >
+            LinkedIn
+          </Link>
+          <Link
+            href="https://twitter.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[#8b919d] hover:text-[#58a6ff] transition-colors"
+          >
+            Twitter
+          </Link>
+          <Link
+            href="mailto:hello@example.com"
+            className="text-[#8b919d] hover:text-[#58a6ff] transition-colors"
+          >
+            Email
+          </Link>
+        </div>
+
+        <div className="flex items-center gap-3 text-xs text-[#8b919d]">
+          <span className="inline-block h-2 w-2 rounded-full bg-[#74dd7e]" />
+          <span>System Online</span>
+          <span className="text-[#414752]">|</span>
+          <span>Branch: main</span>
+        </div>
+      </div>
+    </footer>
+  );
+}

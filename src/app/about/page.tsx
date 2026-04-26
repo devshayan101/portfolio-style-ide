@@ -1,0 +1,126 @@
+import TerminalWindow from "@/components/TerminalWindow";
+
+const experiences = [
+  {
+    period: "2023 — Present",
+    role: "Senior Full-Stack Engineer",
+    company: "TechCorp",
+    description:
+      "Leading frontend architecture for a B2B SaaS platform. Mentoring junior developers and establishing code standards across 4 teams.",
+  },
+  {
+    period: "2021 — 2023",
+    role: "Full-Stack Developer",
+    company: "StartupXYZ",
+    description:
+      "Built the core product from 0 to 1. Implemented real-time collaboration features and scaled the platform to 50k users.",
+  },
+  {
+    period: "2019 — 2021",
+    role: "Frontend Engineer",
+    company: "AgencyCo",
+    description:
+      "Delivered 20+ client projects using React and Next.js. Specialized in performance optimization and accessibility.",
+  },
+];
+
+const education = [
+  {
+    period: "2015 — 2019",
+    degree: "BSc Computer Science",
+    institution: "University of Technology",
+  },
+];
+
+export default function About() {
+  return (
+    <div className="mx-auto max-w-[1280px] px-6 py-16 md:py-24">
+      <div className="mb-6 font-display text-xs uppercase tracking-[0.1em] text-[#8b919d]">
+        System Profile
+      </div>
+      <h1 className="mb-16 font-display text-4xl font-bold leading-[1.1] tracking-tight text-[#e5e2e1] md:text-5xl">
+        About Me<span className="text-[#58a6ff]">.</span>
+        <span className="animate-blink text-[#58a6ff]">_</span>
+      </h1>
+
+      <div className="grid gap-8 lg:grid-cols-[1fr_2fr]">
+        {/* Bio Card */}
+        <TerminalWindow title="bio.md">
+          <div className="flex flex-col gap-4">
+            <p className="text-sm leading-[1.7] text-[#c0c7d4]">
+              I am a software engineer with a passion for building systems that
+              are both beautiful and robust. My work sits at the intersection of
+              design and engineering — I believe great software should feel
+              inevitable.
+            </p>
+            <p className="text-sm leading-[1.7] text-[#c0c7d4]">
+              When I am not shipping code, you will find me exploring open-source
+              ecosystems, contributing to developer tools, or experimenting with
+              creative coding projects.
+            </p>
+            <div className="mt-2 flex flex-col gap-2 font-mono text-xs text-[#8b919d]">
+              <span>
+                Location: <span className="text-[#ffb77c]">Remote / UTC+1</span>
+              </span>
+              <span>
+                Languages: <span className="text-[#74dd7e]">EN, ES</span>
+              </span>
+              <span>
+                Editor: <span className="text-[#58a6ff]">Neovim</span>
+              </span>
+              <span>
+                OS: <span className="text-[#58a6ff]">Arch Linux</span>
+              </span>
+            </div>
+          </div>
+        </TerminalWindow>
+
+        {/* Experience */}
+        <div className="flex flex-col gap-6">
+          <h2 className="font-display text-sm font-semibold uppercase tracking-wider text-[#8b919d]">
+            Experience
+          </h2>
+          {experiences.map((exp) => (
+            <TerminalWindow
+              key={exp.period}
+              title={`${exp.company.toLowerCase().replace(/\s+/g, "-")}.log`}
+            >
+              <div className="mb-1 font-mono text-xs text-[#8b919d]">
+                {exp.period}
+              </div>
+              <h3 className="mb-1 font-display text-lg font-semibold text-[#e5e2e1]">
+                {exp.role}
+              </h3>
+              <div className="mb-3 font-mono text-sm text-[#58a6ff]">
+                @{exp.company}
+              </div>
+              <p className="text-sm leading-[1.6] text-[#c0c7d4]">
+                {exp.description}
+              </p>
+            </TerminalWindow>
+          ))}
+
+          <h2 className="mt-4 font-display text-sm font-semibold uppercase tracking-wider text-[#8b919d]">
+            Education
+          </h2>
+          {education.map((edu) => (
+            <TerminalWindow
+              key={edu.period}
+              title={`${edu.institution.toLowerCase().replace(/\s+/g, "-")}.cert`}
+            >
+              <div className="mb-1 font-mono text-xs text-[#8b919d]">
+                {edu.period}
+              </div>
+              <h3 className="font-display text-lg font-semibold text-[#e5e2e1]">
+                {edu.degree}
+              </h3>
+              <div className="font-mono text-sm text-[#58a6ff]">
+                @{edu.institution}
+              </div>
+            </TerminalWindow>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}

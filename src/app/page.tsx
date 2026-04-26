@@ -1,65 +1,158 @@
-import Image from "next/image";
+import Link from "next/link";
+import TerminalWindow from "@/components/TerminalWindow";
+
+const skills = [
+  "React", "Next.js", "TypeScript", "Node.js", "Tailwind CSS",
+  "PostgreSQL", "Docker", "AWS", "GraphQL", "Rust",
+];
+
+const featuredProjects = [
+  {
+    title: "E-Commerce Platform",
+    description: "Full-stack marketplace with real-time inventory and payment processing.",
+    tags: ["Next.js", "Stripe", "Prisma"],
+  },
+  {
+    title: "AI Dashboard",
+    description: "Analytics interface for machine learning model performance monitoring.",
+    tags: ["React", "D3.js", "Python"],
+  },
+  {
+    title: "DevOps CLI",
+    description: "Command-line toolkit for automating cloud infrastructure deployment.",
+    tags: ["Rust", "Terraform", "AWS"],
+  },
+  {
+    title: "Mobile SDK",
+    description: "Cross-platform SDK for embedded payment widgets.",
+    tags: ["TypeScript", "React Native", "Jest"],
+  },
+];
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="mx-auto max-w-[1280px] px-6">
+      {/* Hero Section */}
+      <section className="flex min-h-[80dvh] flex-col justify-center py-16 md:py-24">
+        <div className="mb-6 font-display text-xs uppercase tracking-[0.1em] text-[#8b919d]">
+          <span className="text-[#74dd7e]">●</span> Available for Work
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+
+        <h1 className="mb-6 font-display text-4xl font-bold leading-[1.1] tracking-tight text-[#e5e2e1] md:text-6xl lg:text-7xl">
+          Building systems
+          <br />
+          that <span className="text-[#58a6ff]">scale</span>
+          <span className="animate-blink text-[#58a6ff]">_</span>
+        </h1>
+
+        <p className="mb-10 max-w-xl text-lg leading-[1.7] text-[#c0c7d4]">
+          Full-stack engineer crafting precise, high-performance applications.
+          Obsessed with clean architecture, developer experience, and the space
+          between design and engineering.
+        </p>
+
+        <TerminalWindow title="identity.json" className="mb-10 max-w-2xl">
+          <pre className="overflow-x-auto text-sm leading-6">
+            <code className="font-mono">
+              <span className="text-[#8b919d]">{`{`}</span>
+              {"\n"}
+              <span className="text-[#c0c7d4]">  </span>
+              <span className="text-[#74dd7e]">&quot;role&quot;</span>
+              <span className="text-[#e5e2e1]">: </span>
+              <span className="text-[#ffb77c]">&quot;Full-Stack Engineer&quot;</span>
+              <span className="text-[#e5e2e1]">,</span>
+              {"\n"}
+              <span className="text-[#c0c7d4]">  </span>
+              <span className="text-[#74dd7e]">&quot;location&quot;</span>
+              <span className="text-[#e5e2e1]">: </span>
+              <span className="text-[#ffb77c]">&quot;Remote / UTC+1&quot;</span>
+              <span className="text-[#e5e2e1]">,</span>
+              {"\n"}
+              <span className="text-[#c0c7d4]">  </span>
+              <span className="text-[#74dd7e]">&quot;stack&quot;</span>
+              <span className="text-[#e5e2e1]">: [</span>
+              <span className="text-[#ffb77c]">&quot;React&quot;</span>
+              <span className="text-[#e5e2e1]">, </span>
+              <span className="text-[#ffb77c]">&quot;Node&quot;</span>
+              <span className="text-[#e5e2e1]">, </span>
+              <span className="text-[#ffb77c]">&quot;TypeScript&quot;</span>
+              <span className="text-[#e5e2e1]">]</span>
+              {"\n"}
+              <span className="text-[#8b919d]">{`}`}</span>
+            </code>
+          </pre>
+        </TerminalWindow>
+
+        <div className="flex flex-col gap-4 sm:flex-row">
+          <Link
+            href="/selectedwork"
+            className="inline-flex h-12 items-center justify-center bg-[#58a6ff] px-6 text-sm font-semibold text-[#00315c] transition-transform hover:-translate-y-0.5"
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+            View Selected Work
+          </Link>
+          <Link
+            href="/contact"
+            className="inline-flex h-12 items-center justify-center border border-[#8b919d] px-6 text-sm font-medium text-[#e5e2e1] transition-colors hover:border-[#58a6ff] hover:text-[#58a6ff]"
           >
-            Documentation
-          </a>
+            Get in Touch
+          </Link>
         </div>
-      </main>
+      </section>
+
+      {/* Skills */}
+      <section className="border-t border-[#414752] py-16">
+        <h2 className="mb-8 font-display text-xs uppercase tracking-[0.1em] text-[#8b919d]">
+          Tech Stack
+        </h2>
+        <div className="flex flex-wrap gap-3">
+          {skills.map((skill) => (
+            <span
+              key={skill}
+              className="border border-[#414752] bg-[#201f1f] px-4 py-2 text-sm font-mono text-[#74dd7e] transition-colors hover:border-[#74dd7e]"
+            >
+              {skill}
+            </span>
+          ))}
+        </div>
+      </section>
+
+      {/* Featured Projects Preview */}
+      <section className="border-t border-[#414752] py-16">
+        <div className="mb-10 flex items-center justify-between">
+          <h2 className="font-display text-2xl font-semibold tracking-tight text-[#e5e2e1]">
+            Selected Work
+          </h2>
+          <Link
+            href="/selectedwork"
+            className="text-sm text-[#58a6ff] hover:underline"
+          >
+            View All →
+          </Link>
+        </div>
+
+        <div className="grid gap-6 md:grid-cols-2">
+          {featuredProjects.map((project) => (
+            <TerminalWindow key={project.title} title={`${project.title.toLowerCase().replace(/\s+/g, "-")}.tsx`}>
+              <h3 className="mb-2 font-display text-lg font-semibold text-[#e5e2e1]">
+                {project.title}
+              </h3>
+              <p className="mb-4 text-sm leading-[1.6] text-[#c0c7d4]">
+                {project.description}
+              </p>
+              <div className="flex flex-wrap gap-2">
+                {project.tags.map((tag) => (
+                  <span
+                    key={tag}
+                    className="text-xs font-mono text-[#ffb77c]"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </TerminalWindow>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }
