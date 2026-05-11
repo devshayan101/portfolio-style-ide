@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="mx-auto flex max-w-[1280px] flex-col items-center justify-between gap-4 px-6 py-8 md:flex-row">
         <div className="flex items-center gap-4 text-sm text-[#8b919d]">
           <span className="font-display">
-            <span className="text-[#58a6ff]">$</span> dev
+            <span className="text-[#58a6ff]">$</span> shayanDev
           </span>
           <span>//</span>
           <span>2026</span>

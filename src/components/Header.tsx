@@ -15,13 +15,13 @@ export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-[#414752] bg-[#131313]/90 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-white/10 bg-[#131313]/70 backdrop-blur-md shadow-[0_10px_20px_rgba(0,0,0,0.3)]">
       <div className="mx-auto flex max-w-[1280px] items-center justify-between px-6 py-4">
         <Link
           href="#home"
           className="font-display text-lg font-semibold tracking-tight text-[#e5e2e1] hover:text-[#58a6ff] transition-colors"
         >
-          <span className="text-[#58a6ff]">$</span> dev
+          <span className="text-[#58a6ff]">$</span> shayanDev
         </Link>
 
         {/* Desktop nav */}
@@ -57,7 +57,7 @@ export default function Header() {
 
       {/* Mobile menu */}
       {menuOpen && (
-        <nav className="md:hidden border-t border-[#414752] bg-[#131313] px-6 py-4">
+        <nav className="md:hidden border-t border-white/10 bg-[#131313]/90 backdrop-blur-md px-6 py-4">
           <div className="flex flex-col gap-4">
             {navLinks.map((link) => (
               <Link
