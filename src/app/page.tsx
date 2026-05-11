@@ -1,5 +1,3 @@
-"use client";
-
 import Link from "next/link";
 import TerminalWindow from "@/components/TerminalWindow";
 import AboutSection from "@/components/sections/AboutSection";
