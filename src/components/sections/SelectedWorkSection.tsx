@@ -51,16 +51,16 @@ const projects = [
   },
 ];
 
-export default function SelectedWork() {
+export default function SelectedWorkSection() {
   return (
-    <div className="mx-auto max-w-[1280px] px-6 py-16 md:py-24">
+    <section id="selectedwork" className="border-t border-[#414752] py-16 md:py-24">
       <div className="mb-6 font-display text-xs uppercase tracking-[0.1em] text-[#8b919d]">
         Repository Index
       </div>
-      <h1 className="mb-16 font-display text-4xl font-bold leading-[1.1] tracking-tight text-[#e5e2e1] md:text-5xl">
+      <h2 className="mb-16 font-display text-4xl font-bold leading-[1.1] tracking-tight text-[#e5e2e1] md:text-5xl">
         Selected Work<span className="text-[#58a6ff]">.</span>
         <span className="animate-blink text-[#58a6ff]">_</span>
-      </h1>
+      </h2>
 
       <div className="flex flex-col gap-6">
         {projects.map((project, index) => (
@@ -99,6 +99,6 @@ export default function SelectedWork() {
           </TerminalWindow>
         ))}
       </div>
-    </div>
+    </section>
   );
 }

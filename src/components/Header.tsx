@@ -4,11 +4,11 @@ import Link from "next/link";
 import { useState } from "react";
 
 const navLinks = [
-  { href: "/", label: "Home" },
-  { href: "/capabilities", label: "Capabilities" },
-  { href: "/selectedwork", label: "Selected Work" },
-  { href: "/about", label: "About" },
-  { href: "/contact", label: "Contact" },
+  { href: "#home", label: "Home" },
+  { href: "#capabilities", label: "Capabilities" },
+  { href: "#selectedwork", label: "Selected Work" },
+  { href: "#about", label: "About" },
+  { href: "#contact", label: "Contact" },
 ];
 
 export default function Header() {
@@ -18,7 +18,7 @@ export default function Header() {
     <header className="sticky top-0 z-50 border-b border-[#414752] bg-[#131313]/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-[1280px] items-center justify-between px-6 py-4">
         <Link
-          href="/"
+          href="#home"
           className="font-display text-lg font-semibold tracking-tight text-[#e5e2e1] hover:text-[#58a6ff] transition-colors"
         >
           <span className="text-[#58a6ff]">$</span> dev

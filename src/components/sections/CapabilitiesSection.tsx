@@ -49,16 +49,16 @@ const levelColor: Record<string, string> = {
   Beginner: "text-[#58a6ff]",
 };
 
-export default function Capabilities() {
+export default function CapabilitiesSection() {
   return (
-    <div className="mx-auto max-w-[1280px] px-6 py-16 md:py-24">
+    <section id="capabilities" className="border-t border-[#414752] py-16 md:py-24">
       <div className="mb-6 font-display text-xs uppercase tracking-[0.1em] text-[#8b919d]">
         System Configuration
       </div>
-      <h1 className="mb-16 font-display text-4xl font-bold leading-[1.1] tracking-tight text-[#e5e2e1] md:text-5xl">
+      <h2 className="mb-16 font-display text-4xl font-bold leading-[1.1] tracking-tight text-[#e5e2e1] md:text-5xl">
         Capabilities<span className="text-[#58a6ff]">.</span>
         <span className="animate-blink text-[#58a6ff]">_</span>
-      </h1>
+      </h2>
 
       <div className="grid gap-6 md:grid-cols-2">
         {capabilities.map((cap) => (
@@ -89,6 +89,6 @@ export default function Capabilities() {
           </TerminalWindow>
         ))}
       </div>
-    </div>
+    </section>
   );
 }

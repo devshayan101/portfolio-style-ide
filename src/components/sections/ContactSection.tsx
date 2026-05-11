@@ -2,16 +2,16 @@
 
 import TerminalWindow from "@/components/TerminalWindow";
 
-export default function Contact() {
+export default function ContactSection() {
   return (
-    <div className="mx-auto max-w-[1280px] px-6 py-16 md:py-24">
+    <section id="contact" className="border-t border-[#414752] py-16 md:py-24">
       <div className="mb-6 font-display text-xs uppercase tracking-[0.1em] text-[#8b919d]">
         Communication Sequence
       </div>
-      <h1 className="mb-16 font-display text-4xl font-bold leading-[1.1] tracking-tight text-[#e5e2e1] md:text-5xl">
+      <h2 className="mb-16 font-display text-4xl font-bold leading-[1.1] tracking-tight text-[#e5e2e1] md:text-5xl">
         Contact<span className="text-[#58a6ff]">.</span>
         <span className="animate-blink text-[#58a6ff]">_</span>
-      </h1>
+      </h2>
 
       <div className="grid gap-8 lg:grid-cols-[1fr_2fr]">
         {/* Contact Info */}
@@ -135,6 +135,6 @@ export default function Contact() {
           </form>
         </TerminalWindow>
       </div>
-    </div>
+    </section>
   );
 }

@@ -32,16 +32,16 @@ const education = [
   },
 ];
 
-export default function About() {
+export default function AboutSection() {
   return (
-    <div className="mx-auto max-w-[1280px] px-6 py-16 md:py-24">
+    <section id="about" className="border-t border-[#414752] py-16 md:py-24">
       <div className="mb-6 font-display text-xs uppercase tracking-[0.1em] text-[#8b919d]">
         System Profile
       </div>
-      <h1 className="mb-16 font-display text-4xl font-bold leading-[1.1] tracking-tight text-[#e5e2e1] md:text-5xl">
+      <h2 className="mb-16 font-display text-4xl font-bold leading-[1.1] tracking-tight text-[#e5e2e1] md:text-5xl">
         About Me<span className="text-[#58a6ff]">.</span>
         <span className="animate-blink text-[#58a6ff]">_</span>
-      </h1>
+      </h2>
 
       <div className="grid gap-8 lg:grid-cols-[1fr_2fr]">
         {/* Bio Card */}
@@ -77,9 +77,9 @@ export default function About() {
 
         {/* Experience */}
         <div className="flex flex-col gap-6">
-          <h2 className="font-display text-sm font-semibold uppercase tracking-wider text-[#8b919d]">
+          <h3 className="font-display text-sm font-semibold uppercase tracking-wider text-[#8b919d]">
             Experience
-          </h2>
+          </h3>
           {experiences.map((exp) => (
             <TerminalWindow
               key={exp.period}
@@ -88,9 +88,9 @@ export default function About() {
               <div className="mb-1 font-mono text-xs text-[#8b919d]">
                 {exp.period}
               </div>
-              <h3 className="mb-1 font-display text-lg font-semibold text-[#e5e2e1]">
+              <h4 className="mb-1 font-display text-lg font-semibold text-[#e5e2e1]">
                 {exp.role}
-              </h3>
+              </h4>
               <div className="mb-3 font-mono text-sm text-[#58a6ff]">
                 @{exp.company}
               </div>
@@ -100,9 +100,9 @@ export default function About() {
             </TerminalWindow>
           ))}
 
-          <h2 className="mt-4 font-display text-sm font-semibold uppercase tracking-wider text-[#8b919d]">
+          <h3 className="mt-4 font-display text-sm font-semibold uppercase tracking-wider text-[#8b919d]">
             Education
-          </h2>
+          </h3>
           {education.map((edu) => (
             <TerminalWindow
               key={edu.period}
@@ -111,9 +111,9 @@ export default function About() {
               <div className="mb-1 font-mono text-xs text-[#8b919d]">
                 {edu.period}
               </div>
-              <h3 className="font-display text-lg font-semibold text-[#e5e2e1]">
+              <h4 className="font-display text-lg font-semibold text-[#e5e2e1]">
                 {edu.degree}
-              </h3>
+              </h4>
               <div className="font-mono text-sm text-[#58a6ff]">
                 @{edu.institution}
               </div>
@@ -121,6 +121,6 @@ export default function About() {
           ))}
         </div>
       </div>
-    </div>
+    </section>
   );
 }

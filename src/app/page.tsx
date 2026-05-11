@@ -1,39 +1,17 @@
+"use client";
+
 import Link from "next/link";
 import TerminalWindow from "@/components/TerminalWindow";
-
-const skills = [
-  "React", "Next.js", "TypeScript", "Node.js", "Tailwind CSS",
-  "PostgreSQL", "Docker", "AWS", "GraphQL", "Rust",
-];
-
-const featuredProjects = [
-  {
-    title: "E-Commerce Platform",
-    description: "Full-stack marketplace with real-time inventory and payment processing.",
-    tags: ["Next.js", "Stripe", "Prisma"],
-  },
-  {
-    title: "AI Dashboard",
-    description: "Analytics interface for machine learning model performance monitoring.",
-    tags: ["React", "D3.js", "Python"],
-  },
-  {
-    title: "DevOps CLI",
-    description: "Command-line toolkit for automating cloud infrastructure deployment.",
-    tags: ["Rust", "Terraform", "AWS"],
-  },
-  {
-    title: "Mobile SDK",
-    description: "Cross-platform SDK for embedded payment widgets.",
-    tags: ["TypeScript", "React Native", "Jest"],
-  },
-];
+import AboutSection from "@/components/sections/AboutSection";
+import CapabilitiesSection from "@/components/sections/CapabilitiesSection";
+import SelectedWorkSection from "@/components/sections/SelectedWorkSection";
+import ContactSection from "@/components/sections/ContactSection";
 
 export default function Home() {
   return (
     <div className="mx-auto max-w-[1280px] px-6">
       {/* Hero Section */}
-      <section className="flex min-h-[80dvh] flex-col justify-center py-16 md:py-24">
+      <section id="home" className="flex min-h-[90dvh] flex-col justify-center py-16 md:py-24">
         <div className="mb-6 font-display text-xs uppercase tracking-[0.1em] text-[#8b919d]">
           <span className="text-[#74dd7e]">●</span> Available for Work
         </div>
@@ -85,13 +63,13 @@ export default function Home() {
 
         <div className="flex flex-col gap-4 sm:flex-row">
           <Link
-            href="/selectedwork"
+            href="#selectedwork"
             className="inline-flex h-12 items-center justify-center bg-[#58a6ff] px-6 text-sm font-semibold text-[#00315c] transition-transform hover:-translate-y-0.5"
           >
             View Selected Work
           </Link>
           <Link
-            href="/contact"
+            href="#contact"
             className="inline-flex h-12 items-center justify-center border border-[#8b919d] px-6 text-sm font-medium text-[#e5e2e1] transition-colors hover:border-[#58a6ff] hover:text-[#58a6ff]"
           >
             Get in Touch
@@ -99,60 +77,10 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Skills */}
-      <section className="border-t border-[#414752] py-16">
-        <h2 className="mb-8 font-display text-xs uppercase tracking-[0.1em] text-[#8b919d]">
-          Tech Stack
-        </h2>
-        <div className="flex flex-wrap gap-3">
-          {skills.map((skill) => (
-            <span
-              key={skill}
-              className="border border-[#414752] bg-[#201f1f] px-4 py-2 text-sm font-mono text-[#74dd7e] transition-colors hover:border-[#74dd7e]"
-            >
-              {skill}
-            </span>
-          ))}
-        </div>
-      </section>
-
-      {/* Featured Projects Preview */}
-      <section className="border-t border-[#414752] py-16">
-        <div className="mb-10 flex items-center justify-between">
-          <h2 className="font-display text-2xl font-semibold tracking-tight text-[#e5e2e1]">
-            Selected Work
-          </h2>
-          <Link
-            href="/selectedwork"
-            className="text-sm text-[#58a6ff] hover:underline"
-          >
-            View All →
-          </Link>
-        </div>
-
-        <div className="grid gap-6 md:grid-cols-2">
-          {featuredProjects.map((project) => (
-            <TerminalWindow key={project.title} title={`${project.title.toLowerCase().replace(/\s+/g, "-")}.tsx`}>
-              <h3 className="mb-2 font-display text-lg font-semibold text-[#e5e2e1]">
-                {project.title}
-              </h3>
-              <p className="mb-4 text-sm leading-[1.6] text-[#c0c7d4]">
-                {project.description}
-              </p>
-              <div className="flex flex-wrap gap-2">
-                {project.tags.map((tag) => (
-                  <span
-                    key={tag}
-                    className="text-xs font-mono text-[#ffb77c]"
-                  >
-                    {tag}
-                  </span>
-                ))}
-              </div>
-            </TerminalWindow>
-          ))}
-        </div>
-      </section>
+      <CapabilitiesSection />
+      <SelectedWorkSection />
+      <AboutSection />
+      <ContactSection />
     </div>
   );
 }
