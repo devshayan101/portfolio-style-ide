@@ -5,43 +5,65 @@ const capabilities = [
     category: "Frontend",
     items: [
       { name: "React / Next.js", level: "Advanced" },
-      { name: "TypeScript", level: "Advanced" },
-      { name: "Tailwind CSS", level: "Advanced" },
-      { name: "D3.js / Canvas", level: "Intermediate" },
-      { name: "React Native", level: "Intermediate" },
+      { name: "TypeScript / JS", level: "Advanced" },
+      { name: "Tailwind / SASS", level: "Advanced" },
+      { name: "HTML5 / CSS3", level: "Advanced" },
+      { name: "Ant Design / Bootstrap", level: "Advanced" },
     ],
   },
   {
     category: "Backend",
     items: [
       { name: "Node.js / Express", level: "Advanced" },
-      { name: "PostgreSQL", level: "Advanced" },
-      { name: "GraphQL / Apollo", level: "Intermediate" },
-      { name: "Redis", level: "Intermediate" },
-      { name: "Rust", level: "Intermediate" },
+      { name: "tRPC / GraphQL / REST", level: "Advanced" },
+      { name: "JWT / OAuth / Clerk", level: "Advanced" },
+      { name: "MVC / Architecture", level: "Advanced" },
+      { name: "EJS / Handlebars", level: "Advanced" },
     ],
   },
   {
-    category: "DevOps",
+    category: "Data & Infra",
     items: [
-      { name: "Docker", level: "Advanced" },
-      { name: "AWS / GCP", level: "Intermediate" },
-      { name: "CI/CD", level: "Intermediate" },
-      { name: "Terraform", level: "Intermediate" },
-      { name: "Kubernetes", level: "Beginner" },
+      { name: "PostgreSQL / MySQL", level: "Advanced" },
+      { name: "MongoDB / ORM", level: "Advanced" },
+      { name: "AWS (EC2 / S3 / Lambda)", level: "Advanced" },
+      { name: "Redis / BullMQ", level: "Advanced" },
+      { name: "Git / SSH / CI-CD", level: "Advanced" },
     ],
   },
   {
-    category: "Tools",
+    category: "AI & RAG",
     items: [
-      { name: "Git", level: "Advanced" },
-      { name: "Linux", level: "Advanced" },
-      { name: "Figma", level: "Intermediate" },
-      { name: "Neovim", level: "Advanced" },
-      { name: "Jest / Vitest", level: "Advanced" },
+      { name: "RAG / LangChain", level: "Advanced" },
+      { name: "LangGraph / Vector", level: "Advanced" },
+      { name: "Vector Embedding", level: "Advanced" },
+      { name: "OCR Extraction", level: "Advanced" },
+      { name: "Intelligent Search", level: "Advanced" },
+    ],
+  },
+  {
+    category: "Mobile Dev",
+    items: [
+      { name: "Capacitor", level: "Advanced" },
+      { name: "Ionic", level: "Advanced" },
+      { name: "React Native", level: "Advanced" },
+      { name: "Mobile UI / UX", level: "Advanced" },
+      { name: "Store Deployment", level: "Intermediate" },
+    ],
+  },
+  {
+    category: "Desktop Dev",
+    items: [
+      { name: "Electron", level: "Advanced" },
+      { name: "Desktop Integration", level: "Advanced" },
+      { name: "Cross-platform Apps", level: "Advanced" },
+      { name: "System APIs", level: "Advanced" },
+      { name: "Auto-updates", level: "Intermediate" },
     ],
   },
 ];
+
+
 
 const levelColor: Record<string, string> = {
   Advanced: "text-[#74dd7e]",

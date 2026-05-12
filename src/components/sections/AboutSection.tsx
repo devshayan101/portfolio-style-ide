@@ -48,30 +48,30 @@ export default function AboutSection() {
         <TerminalWindow title="bio.md">
           <div className="flex flex-col gap-4">
             <p className="text-sm leading-[1.7] text-[#c0c7d4]">
-              I am a software engineer with a passion for building systems that
-              are both beautiful and robust. My work sits at the intersection of
-              design and engineering — I believe great software should feel
-              inevitable.
+              I am a Full-Stack & AI Engineer specializing in building intelligent systems
+              that scale. My expertise lies in bridging the gap between robust backend architectures
+              and modern AI workflows like RAG, LangChain, and vector-driven search.
             </p>
             <p className="text-sm leading-[1.7] text-[#c0c7d4]">
-              When I am not shipping code, you will find me exploring open-source
-              ecosystems, contributing to developer tools, or experimenting with
-              creative coding projects.
+              I focus on creating high-performance applications with tRPC, Next.js, and
+              distributed systems using Redis and BullMQ. I believe in engineering
+              solutions that are not only functional but architecturally elegant.
             </p>
             <div className="mt-2 flex flex-col gap-2 font-mono text-xs text-[#8b919d]">
               <span>
-                Location: <span className="text-[#ffb77c]">Remote / UTC+1</span>
+                Location: <span className="text-[#ffb77c]">Remote / IST (UTC+5:30)</span>
               </span>
               <span>
-                Languages: <span className="text-[#74dd7e]">EN, ES</span>
+                Languages: <span className="text-[#74dd7e]">JS/TS, Python, English, Urdu</span>
               </span>
               <span>
-                Editor: <span className="text-[#58a6ff]">Neovim</span>
+                Focus: <span className="text-[#58a6ff]">AI Orchestration & RAG</span>
               </span>
               <span>
-                OS: <span className="text-[#58a6ff]">Arch Linux</span>
+                OS: <span className="text-[#58a6ff]">Windows / Linux</span>
               </span>
             </div>
+
           </div>
         </TerminalWindow>
 

@@ -35,24 +35,27 @@ export default function Home() {
               <span className="text-[#c0c7d4]">  </span>
               <span className="text-[#74dd7e]">&quot;role&quot;</span>
               <span className="text-[#e5e2e1]">: </span>
-              <span className="text-[#ffb77c]">&quot;Full-Stack Engineer&quot;</span>
+              <span className="text-[#ffb77c]">&quot;Full-Stack & AI Engineer&quot;</span>
               <span className="text-[#e5e2e1]">,</span>
               {"\n"}
               <span className="text-[#c0c7d4]">  </span>
-              <span className="text-[#74dd7e]">&quot;location&quot;</span>
+              <span className="text-[#74dd7e]">&quot;focus&quot;</span>
               <span className="text-[#e5e2e1]">: </span>
-              <span className="text-[#ffb77c]">&quot;Remote / UTC+1&quot;</span>
+              <span className="text-[#ffb77c]">&quot;RAG / LLM Orchestration&quot;</span>
               <span className="text-[#e5e2e1]">,</span>
               {"\n"}
               <span className="text-[#c0c7d4]">  </span>
               <span className="text-[#74dd7e]">&quot;stack&quot;</span>
               <span className="text-[#e5e2e1]">: [</span>
-              <span className="text-[#ffb77c]">&quot;React&quot;</span>
-              <span className="text-[#e5e2e1]">, </span>
-              <span className="text-[#ffb77c]">&quot;Node&quot;</span>
+              <span className="text-[#ffb77c]">&quot;Next.js&quot;</span>
               <span className="text-[#e5e2e1]">, </span>
               <span className="text-[#ffb77c]">&quot;TypeScript&quot;</span>
+              <span className="text-[#e5e2e1]">, </span>
+              <span className="text-[#ffb77c]">&quot;Node.js&quot;</span>
+              <span className="text-[#e5e2e1]">, </span>
+              <span className="text-[#ffb77c]">&quot;PostgreSQL&quot;</span>
               <span className="text-[#e5e2e1]">]</span>
+
               {"\n"}
               <span className="text-[#8b919d]">{`}`}</span>
             </code>

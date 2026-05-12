@@ -2,54 +2,55 @@ import TerminalWindow from "@/components/TerminalWindow";
 
 const projects = [
   {
-    title: "E-Commerce Platform",
+    title: "RAGForge Platform",
     description:
-      "A full-stack marketplace with real-time inventory management, Stripe payment processing, and an admin dashboard. Handles 10k+ concurrent users.",
-    tags: ["Next.js", "Stripe", "Prisma", "PostgreSQL", "Redis"],
+      "A comprehensive platform for building and managing RAG pipelines. Features document ingestion, vector embeddings orchestration, and a tRPC-powered backend for seamless AI integration.",
+    tags: ["Next.js", "tRPC", "PostgreSQL", "Redis", "LangChain"],
+    status: "Production",
+    year: "2026",
+  },
+  {
+    title: "Tahqeeq AI",
+    description:
+      "An intelligent chat interface that leverages RAGForge's vector search capabilities to provide grounded AI responses. Optimized for speed and architectural modularity.",
+    tags: ["React", "tRPC", "Drizzle ORM", "Genkit", "Tailwind CSS"],
+    status: "Production",
+    year: "2026",
+  },
+  {
+    title: "Portfolio Terminal",
+    description:
+      "A developer-centric portfolio designed with a terminal aesthetic. Built to showcase technical proficiency through a high-performance, responsive interface.",
+    tags: ["Next.js 15", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    status: "Production",
+    year: "2026",
+  },
+  {
+    title: "Mobile Payment SDK",
+    description:
+      "Cross-platform SDK for embedding payment widgets in third-party applications using Capacitor and Ionic. Supports multi-chain authentication.",
+    tags: ["Capacitor", "Ionic", "TypeScript", "React Native"],
     status: "Production",
     year: "2025",
   },
   {
-    title: "AI Dashboard",
+    title: "Distributed Task Queue",
     description:
-      "Real-time analytics interface for monitoring machine learning model performance. Features custom D3.js visualizations and automated alerting.",
-    tags: ["React", "D3.js", "Python", "FastAPI", "WebSockets"],
+      "High-throughput task processing system built with BullMQ and Redis to handle asynchronous background jobs and data synchronization.",
+    tags: ["Node.js", "Redis", "BullMQ", "TypeScript"],
     status: "Production",
     year: "2025",
   },
   {
-    title: "DevOps CLI",
+    title: "OCR Extraction Engine",
     description:
-      "Command-line toolkit written in Rust for automating cloud infrastructure deployment. Reduces deployment time by 80%.",
-    tags: ["Rust", "Terraform", "AWS", "GitHub Actions"],
-    status: "Open Source",
-    year: "2024",
-  },
-  {
-    title: "Mobile SDK",
-    description:
-      "Cross-platform SDK for embedding payment widgets in third-party applications. Supports iOS, Android, and Web.",
-    tags: ["TypeScript", "React Native", "Jest", "Storybook"],
+      "Automated pipeline for extracting structured data from documents using AI-driven OCR techniques and vector storage.",
+    tags: ["Python", "LangChain", "Vector DB", "FastAPI"],
     status: "Production",
     year: "2024",
-  },
-  {
-    title: "Design System",
-    description:
-      "Internal component library with 50+ accessible components. Used across 8 product teams. Documented with Storybook.",
-    tags: ["React", "Tailwind", "Storybook", "A11y"],
-    status: "Internal",
-    year: "2024",
-  },
-  {
-    title: "Real-Time Chat",
-    description:
-      "WebSocket-based messaging platform with end-to-end encryption. Supports file sharing, voice messages, and reactions.",
-    tags: ["Node.js", "Socket.io", "MongoDB", "WebRTC"],
-    status: "Production",
-    year: "2023",
   },
 ];
+
 
 export default function SelectedWorkSection() {
   return (
