@@ -63,9 +63,14 @@ export const portfolioData = {
   ],
   education: [
     {
-      period: "2015 — 2019",
-      degree: "BSc Computer Science",
-      institution: "University of Technology",
+      period: "Jan 2022 — May 2024",
+      degree: "Master of Science - MS, Computer Science",
+      institution: "Liverpool John Moores University",
+    },
+    {
+      period: "Sep 2021 — Oct 2022",
+      degree: "Postgraduate Diploma, Software Development",
+      institution: "International Institute of Information Technology Bangalore",
     },
   ],
   capabilities: [
@@ -134,11 +139,11 @@ export const portfolioData = {
     {
       title: "RAGForge",
       description:
-        "High-performance developer platform for building and deploying RAG pipelines. Features multi-format ingestion, intelligent OCR, parallelized embeddings, and a grounded chat interface with precise source citations.",
-      tags: ["React 19", "Express.js", "tRPC", "MySQL", "BullMQ", "Redis", "Gemini"],
+        "A scalable developer-centric RAG platform featuring asynchronous ingestion via BullMQ background workers. Implements parallelized embedding batches (10x concurrency), LLM-driven OCR, and native database-side vector operations for high-fidelity retrieval.",
+      tags: ["React 19", "tRPC", "Express.js", "BullMQ", "Redis", "MySQL", "Clerk", "Gemini"],
       status: "Production",
       year: "2026",
-      liveLink: "#",
+      liveLink: "https://ragforge-production.up.railway.app/",
       repoLink: "https://github.com/devshayan101/RAGForge",
     },
     {
