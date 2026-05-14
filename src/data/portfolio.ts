@@ -138,6 +138,8 @@ export const portfolioData = {
       tags: ["Next.js", "tRPC", "PostgreSQL", "Redis", "LangChain"],
       status: "Production",
       year: "2026",
+      liveLink: "https://ragforge.shayan.dev",
+      repoLink: "https://github.com/devshayan101/ragforge",
     },
     {
       title: "Tahqeeq AI",
@@ -146,6 +148,8 @@ export const portfolioData = {
       tags: ["React", "tRPC", "Drizzle ORM", "Genkit", "Tailwind CSS"],
       status: "Production",
       year: "2026",
+      liveLink: "https://tahqeeq.shayan.dev",
+      repoLink: "https://github.com/devshayan101/tahqeeq-ai",
     },
     {
       title: "Portfolio Terminal",
@@ -154,6 +158,8 @@ export const portfolioData = {
       tags: ["Next.js 15", "TypeScript", "Tailwind CSS", "Framer Motion"],
       status: "Production",
       year: "2026",
+      liveLink: "https://shayan.dev",
+      repoLink: "https://github.com/devshayan101/portfolio-terminal",
     },
     {
       title: "Mobile Payment SDK",
@@ -162,6 +168,8 @@ export const portfolioData = {
       tags: ["Capacitor", "Ionic", "TypeScript", "React Native"],
       status: "Production",
       year: "2025",
+      liveLink: "#",
+      repoLink: "https://github.com/devshayan101/mobile-payment-sdk",
     },
     {
       title: "Distributed Task Queue",
@@ -170,6 +178,8 @@ export const portfolioData = {
       tags: ["Node.js", "Redis", "BullMQ", "TypeScript"],
       status: "Production",
       year: "2025",
+      liveLink: "#",
+      repoLink: "https://github.com/devshayan101/distributed-task-queue",
     },
     {
       title: "OCR Extraction Engine",
@@ -178,6 +188,8 @@ export const portfolioData = {
       tags: ["Python", "LangChain", "Vector DB", "FastAPI"],
       status: "Production",
       year: "2024",
+      liveLink: "#",
+      repoLink: "https://github.com/devshayan101/ocr-extraction-engine",
     },
   ],
   navLinks: [

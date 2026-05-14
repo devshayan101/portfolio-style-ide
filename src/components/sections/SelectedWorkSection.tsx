@@ -39,13 +39,40 @@ export default function SelectedWorkSection() {
                   ))}
                 </div>
               </div>
-              <div className="flex flex-col items-end gap-1 md:pl-8">
-                <span className="font-mono text-xs text-[#8b919d]">
-                  Status: <span className="text-[#74dd7e]">{project.status}</span>
-                </span>
-                <span className="font-mono text-xs text-[#8b919d]">
-                  Year: <span className="text-[#ffb77c]">{project.year}</span>
-                </span>
+              <div className="flex flex-col items-end gap-2 md:pl-8">
+                <div className="flex flex-col items-end gap-1">
+                  <span className="font-mono text-xs text-[#8b919d]">
+                    Status: <span className="text-[#74dd7e]">{project.status}</span>
+                  </span>
+                  <span className="font-mono text-xs text-[#8b919d]">
+                    Year: <span className="text-[#ffb77c]">{project.year}</span>
+                  </span>
+                </div>
+                
+                <div className="mt-2 flex gap-4">
+                  {project.liveLink && project.liveLink !== "#" && (
+                    <a
+                      href={project.liveLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-mono text-xs text-[#58a6ff] hover:underline flex items-center gap-1"
+                    >
+                      <span>live_demo</span>
+                      <span className="text-[10px]">↗</span>
+                    </a>
+                  )}
+                  {project.repoLink && (
+                    <a
+                      href={project.repoLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-mono text-xs text-[#8b919d] hover:text-[#e5e2e1] hover:underline flex items-center gap-1"
+                    >
+                      <span>source_code</span>
+                      <span className="text-[10px]">↗</span>
+                    </a>
+                  )}
+                </div>
               </div>
             </div>
           </TerminalWindow>
