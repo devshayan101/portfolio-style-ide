@@ -2,16 +2,10 @@
 
 import Link from "next/link";
 import { useState } from "react";
-
-const navLinks = [
-  { href: "#home", label: "Home" },
-  { href: "#capabilities", label: "Capabilities" },
-  { href: "#selectedwork", label: "Selected Work" },
-  { href: "#about", label: "About" },
-  { href: "#contact", label: "Contact" },
-];
+import { portfolioData } from "@/data/portfolio";
 
 export default function Header() {
+  const { personal, navLinks } = portfolioData;
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
@@ -21,7 +15,7 @@ export default function Header() {
           href="#home"
           className="font-display text-lg font-semibold tracking-tight text-[#e5e2e1] hover:text-[#58a6ff] transition-colors"
         >
-          <span className="text-[#58a6ff]">$</span> shayanDev
+          <span className="text-[#58a6ff]">$</span> {personal.branding}
         </Link>
 
         {/* Desktop nav */}

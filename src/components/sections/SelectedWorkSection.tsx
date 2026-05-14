@@ -1,58 +1,9 @@
 import TerminalWindow from "@/components/TerminalWindow";
-
-const projects = [
-  {
-    title: "RAGForge Platform",
-    description:
-      "A comprehensive platform for building and managing RAG pipelines. Features document ingestion, vector embeddings orchestration, and a tRPC-powered backend for seamless AI integration.",
-    tags: ["Next.js", "tRPC", "PostgreSQL", "Redis", "LangChain"],
-    status: "Production",
-    year: "2026",
-  },
-  {
-    title: "Tahqeeq AI",
-    description:
-      "An intelligent chat interface that leverages RAGForge's vector search capabilities to provide grounded AI responses. Optimized for speed and architectural modularity.",
-    tags: ["React", "tRPC", "Drizzle ORM", "Genkit", "Tailwind CSS"],
-    status: "Production",
-    year: "2026",
-  },
-  {
-    title: "Portfolio Terminal",
-    description:
-      "A developer-centric portfolio designed with a terminal aesthetic. Built to showcase technical proficiency through a high-performance, responsive interface.",
-    tags: ["Next.js 15", "TypeScript", "Tailwind CSS", "Framer Motion"],
-    status: "Production",
-    year: "2026",
-  },
-  {
-    title: "Mobile Payment SDK",
-    description:
-      "Cross-platform SDK for embedding payment widgets in third-party applications using Capacitor and Ionic. Supports multi-chain authentication.",
-    tags: ["Capacitor", "Ionic", "TypeScript", "React Native"],
-    status: "Production",
-    year: "2025",
-  },
-  {
-    title: "Distributed Task Queue",
-    description:
-      "High-throughput task processing system built with BullMQ and Redis to handle asynchronous background jobs and data synchronization.",
-    tags: ["Node.js", "Redis", "BullMQ", "TypeScript"],
-    status: "Production",
-    year: "2025",
-  },
-  {
-    title: "OCR Extraction Engine",
-    description:
-      "Automated pipeline for extracting structured data from documents using AI-driven OCR techniques and vector storage.",
-    tags: ["Python", "LangChain", "Vector DB", "FastAPI"],
-    status: "Production",
-    year: "2024",
-  },
-];
-
+import { portfolioData } from "@/data/portfolio";
 
 export default function SelectedWorkSection() {
+  const { selectedWork } = portfolioData;
+
   return (
     <section id="selectedwork" className="border-t border-[#414752] py-16 md:py-24">
       <div className="mb-6 font-display text-xs uppercase tracking-[0.1em] text-[#8b919d]">
@@ -64,7 +15,7 @@ export default function SelectedWorkSection() {
       </h2>
 
       <div className="flex flex-col gap-6">
-        {projects.map((project, index) => (
+        {selectedWork.map((project, index) => (
           <TerminalWindow
             key={project.title}
             title={`${index + 1}. ${project.title.toLowerCase().replace(/\s+/g, "-")}.project`}

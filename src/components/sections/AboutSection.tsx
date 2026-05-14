@@ -1,38 +1,9 @@
 import TerminalWindow from "@/components/TerminalWindow";
-
-const experiences = [
-  {
-    period: "2023 — Present",
-    role: "Senior Full-Stack Engineer",
-    company: "TechCorp",
-    description:
-      "Leading frontend architecture for a B2B SaaS platform. Mentoring junior developers and establishing code standards across 4 teams.",
-  },
-  {
-    period: "2021 — 2023",
-    role: "Full-Stack Developer",
-    company: "StartupXYZ",
-    description:
-      "Built the core product from 0 to 1. Implemented real-time collaboration features and scaled the platform to 50k users.",
-  },
-  {
-    period: "2019 — 2021",
-    role: "Frontend Engineer",
-    company: "AgencyCo",
-    description:
-      "Delivered 20+ client projects using React and Next.js. Specialized in performance optimization and accessibility.",
-  },
-];
-
-const education = [
-  {
-    period: "2015 — 2019",
-    degree: "BSc Computer Science",
-    institution: "University of Technology",
-  },
-];
+import { portfolioData } from "@/data/portfolio";
 
 export default function AboutSection() {
+  const { personal, about, experience, education } = portfolioData;
+
   return (
     <section id="about" className="border-t border-[#414752] py-16 md:py-24">
       <div className="mb-6 font-display text-xs uppercase tracking-[0.1em] text-[#8b919d]">
@@ -47,31 +18,25 @@ export default function AboutSection() {
         {/* Bio Card */}
         <TerminalWindow title="bio.md">
           <div className="flex flex-col gap-4">
-            <p className="text-sm leading-[1.7] text-[#c0c7d4]">
-              I am a Full-Stack & AI Engineer specializing in building intelligent systems
-              that scale. My expertise lies in bridging the gap between robust backend architectures
-              and modern AI workflows like RAG, LangChain, and vector-driven search.
-            </p>
-            <p className="text-sm leading-[1.7] text-[#c0c7d4]">
-              I focus on creating high-performance applications with tRPC, Next.js, and
-              distributed systems using Redis and BullMQ. I believe in engineering
-              solutions that are not only functional but architecturally elegant.
-            </p>
+            {about.bio.map((paragraph, i) => (
+              <p key={i} className="text-sm leading-[1.7] text-[#c0c7d4]">
+                {paragraph}
+              </p>
+            ))}
             <div className="mt-2 flex flex-col gap-2 font-mono text-xs text-[#8b919d]">
               <span>
-                Location: <span className="text-[#ffb77c]">Remote / IST (UTC+5:30)</span>
+                Location: <span className="text-[#ffb77c]">{personal.location}</span>
               </span>
               <span>
-                Languages: <span className="text-[#74dd7e]">JS/TS, Python, English, Urdu</span>
+                Languages: <span className="text-[#74dd7e]">{personal.languages.join(", ")}</span>
               </span>
               <span>
-                Focus: <span className="text-[#58a6ff]">AI Orchestration & RAG</span>
+                Focus: <span className="text-[#58a6ff]">{personal.focus}</span>
               </span>
               <span>
-                OS: <span className="text-[#58a6ff]">Windows / Linux</span>
+                OS: <span className="text-[#58a6ff]">{personal.os.join(" / ")}</span>
               </span>
             </div>
-
           </div>
         </TerminalWindow>
 
@@ -80,7 +45,7 @@ export default function AboutSection() {
           <h3 className="font-display text-sm font-semibold uppercase tracking-wider text-[#8b919d]">
             Experience
           </h3>
-          {experiences.map((exp) => (
+          {experience.map((exp) => (
             <TerminalWindow
               key={exp.period}
               title={`${exp.company.toLowerCase().replace(/\s+/g, "-")}.log`}

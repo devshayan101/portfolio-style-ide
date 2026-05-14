@@ -1,8 +1,11 @@
 "use client";
 
 import TerminalWindow from "@/components/TerminalWindow";
+import { portfolioData } from "@/data/portfolio";
 
 export default function ContactSection() {
+  const { personal } = portfolioData;
+
   return (
     <section id="contact" className="border-t border-[#414752] py-16 md:py-24">
       <div className="mb-6 font-display text-xs uppercase tracking-[0.1em] text-[#8b919d]">
@@ -21,43 +24,43 @@ export default function ContactSection() {
               <li>
                 <span className="font-mono text-xs text-[#8b919d]">Email</span>
                 <a
-                  href="mailto:hello@example.com"
+                  href={`mailto:${personal.email}`}
                   className="mt-1 block font-mono text-sm text-[#58a6ff] hover:underline"
                 >
-                  hello@example.com
+                  {personal.email}
                 </a>
               </li>
               <li>
                 <span className="font-mono text-xs text-[#8b919d]">GitHub</span>
                 <a
-                  href="https://github.com"
+                  href={personal.social.github}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-1 block font-mono text-sm text-[#58a6ff] hover:underline"
                 >
-                  github.com/username
+                  {personal.social.github.replace("https://", "")}
                 </a>
               </li>
               <li>
                 <span className="font-mono text-xs text-[#8b919d]">LinkedIn</span>
                 <a
-                  href="https://linkedin.com"
+                  href={personal.social.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-1 block font-mono text-sm text-[#58a6ff] hover:underline"
                 >
-                  linkedin.com/in/username
+                  {personal.social.linkedin.replace("https://", "")}
                 </a>
               </li>
               <li>
                 <span className="font-mono text-xs text-[#8b919d]">Twitter</span>
                 <a
-                  href="https://twitter.com"
+                  href={personal.social.twitter}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-1 block font-mono text-sm text-[#58a6ff] hover:underline"
                 >
-                  @username
+                  {personal.social.twitter.replace("https://", "")}
                 </a>
               </li>
             </ul>
@@ -65,9 +68,15 @@ export default function ContactSection() {
 
           <TerminalWindow title="status.txt">
             <div className="flex flex-col gap-2 font-mono text-xs">
-              <span className="text-[#74dd7e]">● Available for freelance</span>
-              <span className="text-[#74dd7e]">● Open to full-time roles</span>
-              <span className="text-[#ffb77c]">○ Not available for consulting</span>
+              <span className={personal.status.availableForFreelance ? "text-[#74dd7e]" : "text-[#8b919d]"}>
+                {personal.status.availableForFreelance ? "●" : "○"} Available for freelance
+              </span>
+              <span className={personal.status.openToFullTime ? "text-[#74dd7e]" : "text-[#8b919d]"}>
+                {personal.status.openToFullTime ? "●" : "○"} Open to full-time roles
+              </span>
+              <span className={personal.status.availableForConsulting ? "text-[#74dd7e]" : "text-[#ffb77c]"}>
+                {personal.status.availableForConsulting ? "●" : "○"} Not available for consulting
+              </span>
             </div>
           </TerminalWindow>
         </div>

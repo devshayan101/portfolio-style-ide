@@ -1,69 +1,5 @@
 import TerminalWindow from "@/components/TerminalWindow";
-
-const capabilities = [
-  {
-    category: "Frontend",
-    items: [
-      { name: "React / Next.js", level: "Advanced" },
-      { name: "TypeScript / JS", level: "Advanced" },
-      { name: "Tailwind / SASS", level: "Advanced" },
-      { name: "HTML5 / CSS3", level: "Advanced" },
-      { name: "Ant Design / Bootstrap", level: "Advanced" },
-    ],
-  },
-  {
-    category: "Backend",
-    items: [
-      { name: "Node.js / Express", level: "Advanced" },
-      { name: "tRPC / GraphQL / REST", level: "Advanced" },
-      { name: "JWT / OAuth / Clerk", level: "Advanced" },
-      { name: "MVC / Architecture", level: "Advanced" },
-      { name: "EJS / Handlebars", level: "Advanced" },
-    ],
-  },
-  {
-    category: "Data & Infra",
-    items: [
-      { name: "PostgreSQL / MySQL", level: "Advanced" },
-      { name: "MongoDB / ORM", level: "Advanced" },
-      { name: "AWS (EC2 / S3 / Lambda)", level: "Advanced" },
-      { name: "Redis / BullMQ", level: "Advanced" },
-      { name: "Git / SSH / CI-CD", level: "Advanced" },
-    ],
-  },
-  {
-    category: "AI & RAG",
-    items: [
-      { name: "RAG / LangChain", level: "Advanced" },
-      { name: "LangGraph / Vector", level: "Advanced" },
-      { name: "Vector Embedding", level: "Advanced" },
-      { name: "OCR Extraction", level: "Advanced" },
-      { name: "Intelligent Search", level: "Advanced" },
-    ],
-  },
-  {
-    category: "Mobile Dev",
-    items: [
-      { name: "Capacitor", level: "Advanced" },
-      { name: "Ionic", level: "Advanced" },
-      { name: "React Native", level: "Advanced" },
-      { name: "Mobile UI / UX", level: "Advanced" },
-      { name: "Store Deployment", level: "Intermediate" },
-    ],
-  },
-  {
-    category: "Desktop Dev",
-    items: [
-      { name: "Electron", level: "Advanced" },
-      { name: "Desktop Integration", level: "Advanced" },
-      { name: "Cross-platform Apps", level: "Advanced" },
-      { name: "System APIs", level: "Advanced" },
-      { name: "Auto-updates", level: "Intermediate" },
-    ],
-  },
-];
-
-
+import { portfolioData } from "@/data/portfolio";
 
 const levelColor: Record<string, string> = {
   Advanced: "text-[#74dd7e]",
@@ -72,6 +8,8 @@ const levelColor: Record<string, string> = {
 };
 
 export default function CapabilitiesSection() {
+  const { capabilities } = portfolioData;
+
   return (
     <section id="capabilities" className="border-t border-[#414752] py-16 md:py-24">
       <div className="mb-6 font-display text-xs uppercase tracking-[0.1em] text-[#8b919d]">
