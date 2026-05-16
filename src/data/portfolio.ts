@@ -1,7 +1,7 @@
 export const portfolioData = {
   personal: {
     name: "Mohammad Shayan Haq",
-    branding: "shayanDev",
+    branding: "devShayan",
     role: "Full-Stack Engineer [AI, Native (Mobile & Desktop)]",
     location: "Remote / IST (UTC+5:30)",
     languages: ["JS/TS", "English", "Hindi", "Urdu"],
