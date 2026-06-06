@@ -126,7 +126,7 @@ export default function ContactSection() {
                 {personal.status.openToFullTime ? "●" : "○"} Open to full-time roles
               </span>
               <span className={personal.status.availableForConsulting ? "text-[#74dd7e]" : "text-[#ffb77c]"}>
-                {personal.status.availableForConsulting ? "●" : "○"} Not available for consulting
+                {personal.status.availableForConsulting ? "●" : "○"} Available for consulting
               </span>
             </div>
           </TerminalWindow>
@@ -200,11 +200,10 @@ export default function ContactSection() {
 
             <div className="flex flex-col gap-4">
               {status !== "idle" && (
-                <div className={`font-mono text-xs ${
-                  status === "sending" ? "text-[#58a6ff]" : 
-                  status === "success" ? "text-[#74dd7e]" : 
-                  "text-[#ff7b72]"
-                }`}>
+                <div className={`font-mono text-xs ${status === "sending" ? "text-[#58a6ff]" :
+                    status === "success" ? "text-[#74dd7e]" :
+                      "text-[#ff7b72]"
+                  }`}>
                   {status === "sending" && <span className="animate-pulse">_</span>} {statusMessage}
                 </div>
               )}
@@ -212,11 +211,10 @@ export default function ContactSection() {
               <button
                 type="submit"
                 disabled={status === "sending"}
-                className={`inline-flex h-12 items-center justify-center px-6 text-sm font-semibold transition-all ${
-                  status === "sending" 
-                    ? "bg-[#30363d] text-[#8b919d] cursor-not-allowed" 
+                className={`inline-flex h-12 items-center justify-center px-6 text-sm font-semibold transition-all ${status === "sending"
+                    ? "bg-[#30363d] text-[#8b919d] cursor-not-allowed"
                     : "bg-[#58a6ff] text-[#00315c] hover:-translate-y-0.5 active:translate-y-0"
-                }`}
+                  }`}
               >
                 {status === "sending" ? "TRANSMITTING..." : "Send Message"}
               </button>

@@ -11,7 +11,7 @@ export default function Footer() {
           <span className="font-display">
             <span className="text-[#58a6ff]">$</span> {personal.branding}
           </span>
-          <span>//</span>
+          <span>{"//"}</span>
           <span>{meta.year}</span>
         </div>
 

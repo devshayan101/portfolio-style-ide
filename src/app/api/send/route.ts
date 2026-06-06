@@ -11,8 +11,8 @@ export async function POST(request: Request) {
       return Response.json({ error: 'Missing required fields' }, { status: 400 });
     }
 
-    const response = await resend.emails.send({
-      from: 'Portfolio Contact <onboarding@resend.dev>',
+    const { data, error } = await resend.emails.send({
+      from: 'Shayan <connect@devshayan.com>',
       to: ['Mohammadshayanwork@gmail.com'],
       subject: `[Portfolio] ${subject}`,
       replyTo: email,
@@ -30,11 +30,11 @@ export async function POST(request: Request) {
       `,
     });
 
-    if (response.error) {
-      return Response.json(response.error, { status: 500 });
+    if (error) {
+      return Response.json({ error: error.message }, { status: 500 });
     }
 
-    return Response.json({ success: true, data: response.data });
+    return Response.json({ success: true, data });
   } catch (error) {
     return Response.json({ error: (error as Error).message }, { status: 500 });
   }
