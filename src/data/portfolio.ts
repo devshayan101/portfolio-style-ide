@@ -11,13 +11,13 @@ export const portfolioData = {
     email: "Mohammadshayanwork@gmail.com",
     social: {
       github: "https://github.com/devshayan101",
-      linkedin: "https://linkedin.com",
-      twitter: "https://twitter.com",
+      linkedin: "https://www.linkedin.com/in/devshayan/",
+      twitter: "https://x.com/devshayan101",
     },
     status: {
       availableForFreelance: true,
       openToFullTime: true,
-      availableForConsulting: false,
+      availableForConsulting: true,
     },
   },
   hero: {
@@ -160,7 +160,7 @@ export const portfolioData = {
       title: "PathoDesk",
       description:
         "A Laboratory Management System (LMS) designed for modern diagnostic centers. It streamlines patient management, test reports generation, and automated billing workflows.",
-      tags: ["Next.js", "TypeScript", "Tailwind CSS", "Prisma", "PostgreSQL"],
+      tags: ["Electron.js", "Next.js", "TypeScript", "Tailwind CSS", "Prisma", "PostgreSQL"],
       status: "Production",
       year: "2026",
       liveLink: "https://pathodesk.vercel.app",
@@ -213,7 +213,7 @@ export const portfolioData = {
       tags: ["React", "TypeScript", "Tailwind CSS", "Vite", "Bun"],
       status: "Production",
       year: "2026",
-      liveLink: "https://cheque-printer-kappa.vercel.app",
+      liveLink: "https://chequekart.org",
       repoLink: "https://github.com/devshayan101/cheque-printer",
     },
   ],
